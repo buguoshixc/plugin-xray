@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="pxTitle pxDesc">
+  <title id="pxTitle">Plugin X-Ray</title>
+  <desc id="pxDesc">A luminous X-ray scan beam sweeping across a plugin cube held inside a security shield badge.</desc>
+  <defs>
+    <linearGradient id="pxBadge" x1="15" y1="14" x2="113" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1526"/>
+      <stop offset="0.48" stop-color="#151E45"/>
+      <stop offset="1" stop-color="#2A1B4E"/>
+    </linearGradient>
+    <radialGradient id="pxGloss" cx="64" cy="16" r="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7CC4FA" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#5E7CE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0B1526" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pxAura" cx="64" cy="62" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="0.6" stop-color="#34D399" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pxRim" x1="18" y1="18" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8BD8FC"/>
+      <stop offset="0.5" stop-color="#5FE3D6"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="pxCube" x1="38" y1="34" x2="90" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A5F3FC"/>
+      <stop offset="0.55" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <linearGradient id="pxBeam" x1="0" y1="46" x2="0" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="0.88" stop-color="#5EEAD4" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#CCFBEF" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="pxEdge" x1="-24" y1="66" x2="152" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#A7F3D0" stop-opacity="0.92"/>
+      <stop offset="0.8" stop-color="#7DF9D6" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="pxFaceTop" x1="64" y1="32" x2="64" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="pxFaceLeft" x1="38" y1="46" x2="64" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="pxFaceRight" x1="90" y1="46" x2="64" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="pxGlow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.8"/>
+    </filter>
+    <clipPath id="pxShieldClip">
+      <path d="M23 14H105A8 8 0 0 1 113 22V58C113 86 92 103 64 112C36 103 15 86 15 58V22A8 8 0 0 1 23 14Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- outer halo keeps the badge defined on pure dark backgrounds -->
+  <path d="M23 14H105A8 8 0 0 1 113 22V58C113 86 92 103 64 112C36 103 15 86 15 58V22A8 8 0 0 1 23 14Z" fill="none" stroke="url(#pxRim)" stroke-width="2.6" opacity="0.42" filter="url(#pxGlow)"/>
+
+  <!-- badge body -->
+  <path d="M23 14H105A8 8 0 0 1 113 22V58C113 86 92 103 64 112C36 103 15 86 15 58V22A8 8 0 0 1 23 14Z" fill="url(#pxBadge)"/>
+
+  <g clip-path="url(#pxShieldClip)">
+    <rect x="0" y="0" width="128" height="128" fill="url(#pxGloss)"/>
+    <ellipse cx="64" cy="62" rx="46" ry="42" fill="url(#pxAura)"/>
+
+    <!-- x-ray scan beam -->
+    <g transform="rotate(-24 64 64)">
+      <rect x="-24" y="46" width="176" height="20" fill="url(#pxBeam)"/>
+      <line x1="-24" y1="66" x2="152" y2="66" stroke="url(#pxEdge)" stroke-width="1.8"/>
+      <line x1="-24" y1="36" x2="152" y2="36" stroke="#5EEAD4" stroke-width="0.9" opacity="0.26"/>
+    </g>
+
+    <!-- plugin cube -->
+    <g>
+      <polygon points="64,32 88.25,46 64,60 39.75,46" fill="url(#pxFaceTop)"/>
+      <polygon points="64,60 39.75,46 39.75,74 64,88" fill="url(#pxFaceLeft)"/>
+      <polygon points="64,60 88.25,46 88.25,74 64,88" fill="url(#pxFaceRight)"/>
+      <path d="M64 32 39.75 46V74L64 88 88.25 74V46Z" fill="none" stroke="#67E8F9" stroke-width="2.6" stroke-linejoin="round" opacity="0.45" filter="url(#pxGlow)"/>
+      <path d="M64 32 39.75 46V74L64 88 88.25 74V46Z" fill="none" stroke="url(#pxCube)" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M64 60V88M64 60 39.75 46M64 60 88.25 46" fill="none" stroke="url(#pxCube)" stroke-width="1.5" stroke-linejoin="round" opacity="0.7"/>
+      <circle cx="64" cy="60" r="1.9" fill="#CFFAFE"/>
+    </g>
+  </g>
+
+  <!-- inner rim + crisp outer stroke -->
+  <path d="M23 14H105A8 8 0 0 1 113 22V58C113 86 92 103 64 112C36 103 15 86 15 58V22A8 8 0 0 1 23 14Z" transform="translate(64 64) scale(0.915) translate(-64 -64)" fill="none" stroke="url(#pxRim)" stroke-width="1" opacity="0.26"/>
+  <path d="M23 14H105A8 8 0 0 1 113 22V58C113 86 92 103 64 112C36 103 15 86 15 58V22A8 8 0 0 1 23 14Z" fill="none" stroke="url(#pxRim)" stroke-width="1.7"/>
+</svg>

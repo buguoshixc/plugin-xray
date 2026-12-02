@@ -1,0 +1,19 @@
+{
+  "name": "plugin-xray",
+  "version": "0.1.0",
+  "description": "Static security scanner for agent plugins: inspect manifests, hooks, MCP configs, skills, and scripts before installing with L1-L5 risk ratings.",
+  "author": {
+    "name": "Plugin X-Ray Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "scanner",
+    "audit",
+    "supply-chain",
+    "static-analysis",
+    "hooks",
+    "mcp",
+    "skills"
+  ]
+}

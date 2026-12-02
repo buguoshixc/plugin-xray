@@ -1,0 +1,31 @@
+{
+  "name": "plugin-xray",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Static security scanner for agent plugins: inspect manifests, hooks, MCP configs, skills, and scripts before installing with L1-L5 risk ratings.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "plugin-xray": "./scripts/scan-plugin.mjs",
+    "plugin-xray-verify": "./scripts/verify-installed.mjs"
+  },
+  "scripts": {
+    "scan": "node ./scripts/scan-plugin.mjs",
+    "verify": "node ./scripts/verify-installed.mjs",
+    "validate": "node ./scripts/validate-plugin.mjs --strict .",
+    "test": "node --test ./tests/run-tests.mjs"
+  },
+  "files": [
+    ".antigravity-plugin",
+    ".claude-plugin",
+    "assets",
+    "rules",
+    "scripts",
+    "skills",
+    "LICENSE",
+    "README.md"
+  ]
+}

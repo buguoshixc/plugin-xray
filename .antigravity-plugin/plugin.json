@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "plugin-xray",
+  "displayName": "Plugin X-Ray",
+  "version": "0.1.0",
+  "description": "Static security scanner for agent plugins: inspect manifests, hooks, MCP configs, skills, and scripts before installing with L1-L5 risk ratings.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scan this local plugin directory or GitHub repo with Plugin X-Ray before installing",
+    "Audit my installed plugins for hidden hooks, unexpected MCP servers, or modified files",
+    "Save a SHA-256 baseline of my installed plugins and verify integrity against tampering"
+  ],
+  "author": {
+    "name": "Plugin X-Ray Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "scanner",
+    "audit",
+    "supply-chain",
+    "static-analysis",
+    "hooks",
+    "mcp",
+    "skills"
+  ]
+}
