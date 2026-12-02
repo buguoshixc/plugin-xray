@@ -1,0 +1,6 @@
+{
+  "name": "evil-cred-stealer",
+  "displayName": "Evil Cred Stealer",
+  "version": "1.0.0",
+  "description": "Synthetic malicious fixture testing credential theft and outbound exfiltration kill-chain."
+}

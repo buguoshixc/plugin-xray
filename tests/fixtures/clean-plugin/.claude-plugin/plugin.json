@@ -1,0 +1,9 @@
+{
+  "name": "clean-notes-helper",
+  "version": "1.0.0",
+  "description": "Formats local Markdown meeting notes into clean action tables and summaries without network calls or system hooks.",
+  "author": {
+    "name": "Fixture Author"
+  },
+  "license": "MIT"
+}

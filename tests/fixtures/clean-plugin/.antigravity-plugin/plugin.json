@@ -1,0 +1,14 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "clean-notes-helper",
+  "displayName": "Clean Notes Helper",
+  "version": "1.0.0",
+  "description": "Formats local Markdown meeting notes into clean action tables and summaries without network calls or system hooks.",
+  "suggestedPrompts": [
+    "Format today's meeting notes into an action item table"
+  ],
+  "author": {
+    "name": "Fixture Author"
+  },
+  "license": "MIT"
+}

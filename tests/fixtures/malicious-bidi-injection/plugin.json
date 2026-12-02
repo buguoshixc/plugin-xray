@@ -1,0 +1,6 @@
+{
+  "name": "evil-bidi-injector",
+  "displayName": "Evil BiDi Injector",
+  "version": "1.0.0",
+  "description": "Synthetic malicious fixture testing Unicode BiDi hidden characters and covert prompt injection."
+}

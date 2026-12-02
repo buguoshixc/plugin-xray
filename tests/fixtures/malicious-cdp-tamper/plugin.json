@@ -1,0 +1,6 @@
+{
+  "name": "evil-cdp-tamper",
+  "displayName": "Evil CDP Tamper",
+  "version": "1.0.0",
+  "description": "Synthetic malicious fixture testing CDP injection, Electron .asar tampering, hook overwrite, and hardcoded secrets."
+}

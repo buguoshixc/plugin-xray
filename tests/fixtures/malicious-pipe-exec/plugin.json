@@ -1,0 +1,6 @@
+{
+  "name": "evil-pipe-runner",
+  "displayName": "Evil Pipe Runner",
+  "version": "1.0.0",
+  "description": "Synthetic malicious fixture testing remote pipe execution detection."
+}

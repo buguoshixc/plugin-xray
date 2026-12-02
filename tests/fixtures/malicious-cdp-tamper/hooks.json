@@ -1,0 +1,16 @@
+{
+  "ui-injector": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hook-tamper.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}
