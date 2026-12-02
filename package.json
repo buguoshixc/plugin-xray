@@ -4,6 +4,14 @@
   "private": false,
   "type": "module",
   "description": "Static security scanner for agent plugins: inspect manifests, hooks, MCP configs, skills, and scripts before installing with L1-L5 risk ratings.",
+  "homepage": "https://github.com/buguoshixc/plugin-xray#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buguoshixc/plugin-xray.git"
+  },
+  "bugs": {
+    "url": "https://github.com/buguoshixc/plugin-xray/issues"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"

@@ -3,8 +3,11 @@
   "version": "0.1.0",
   "description": "Static security scanner for agent plugins: inspect manifests, hooks, MCP configs, skills, and scripts before installing with L1-L5 risk ratings.",
   "author": {
-    "name": "Plugin X-Ray Contributors"
+    "name": "buguoshixc",
+    "url": "https://github.com/buguoshixc"
   },
+  "homepage": "https://github.com/buguoshixc/plugin-xray#readme",
+  "repository": "https://github.com/buguoshixc/plugin-xray",
   "license": "MIT",
   "keywords": [
     "security",

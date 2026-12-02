@@ -45,8 +45,8 @@ Agent plugins bundle executable hooks, MCP servers, sidecars, scripts, and high-
 #### Antigravity
 
 ```bash
-# Install from GitHub or local directory
-agy plugin install <path-or-repo-url>
+# Install directly from GitHub
+agy plugin install https://github.com/buguoshixc/plugin-xray
 
 # Validate locally in strict mode
 agy plugin validate --strict .
@@ -55,8 +55,8 @@ agy plugin validate --strict .
 #### Claude Code
 
 ```bash
-# Install from local directory or marketplace repository
-claude plugin install <path-or-repo-url>
+# Install from GitHub or local directory
+claude plugin install https://github.com/buguoshixc/plugin-xray
 ```
 
 #### Standalone CLI (Zero Dependencies, Node.js >= 18)
@@ -141,10 +141,10 @@ Agent 插件可以同时携带生命周期 `hooks.json`、MCP 服务、Sidecar�
 
 ```bash
 # Antigravity CLI
-agy plugin install <本地路径或 GitHub 仓库>
+agy plugin install https://github.com/buguoshixc/plugin-xray
 
 # Claude Code
-claude plugin install <本地路径或 GitHub 仓库>
+claude plugin install https://github.com/buguoshixc/plugin-xray
 ```
 
 安装后可在对话中直接触发两个 Skill：

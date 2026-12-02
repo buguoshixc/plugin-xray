@@ -11,8 +11,11 @@
     "Save a SHA-256 baseline of my installed plugins and verify integrity against tampering"
   ],
   "author": {
-    "name": "Plugin X-Ray Contributors"
+    "name": "buguoshixc",
+    "url": "https://github.com/buguoshixc"
   },
+  "homepage": "https://github.com/buguoshixc/plugin-xray#readme",
+  "repository": "https://github.com/buguoshixc/plugin-xray",
   "license": "MIT",
   "keywords": [
     "security",
